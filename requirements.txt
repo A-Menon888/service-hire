@@ -1,0 +1,7 @@
+langchain
+langchain-google-genai
+google-generativeai
+python-dotenv
+langgraph
+chromadb
+sentence-transformers

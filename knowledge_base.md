@@ -1,0 +1,1 @@
+AutoStream is a SaaS product for automated video editing. Pricing: Basic Plan ($29/month, 10 videos/month, 720p, email support only), Pro Plan ($79/month, unlimited videos, 4K resolution, AI captions, 24/7 support). Policies: no refunds after 7 days, 24/7 support only on Pro plan, 14-day free trial on both plans.
